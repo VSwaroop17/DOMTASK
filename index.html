@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart To-Do Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <h2>Smart To-Do Manager</h2><br><br>
+
+    <div class="input-group">
+      <label for="taskInput" id="lab">Task:</label><br>
+      <input type="text" id="taskInput" placeholder="Enter task..."><br>
+      <label for="startDateInput" id="lab">Start Date:</label><br>
+      <input type="date" id="startDateInput"><br>
+      <label for="dueDateInput" id="lab">Due Date:</label><br>
+      <input type="date" id="dueDateInput">
+      <button id="addBtn">Add</button>
+    </div>
+
+    <p>Total Tasks: <span id="taskCount">0</span></p>
+
+    <!-- Progress Bar -->
+    <div class="progress-container">
+      <div id="progressBar"></div>
+    </div>
+    <p id="progressText">0% completed</p>
+
+    <div class="filters">
+      <button onclick="filterTasks('all')">All</button>
+      <button onclick="filterTasks('completed')">Completed</button>
+      <button onclick="filterTasks('pending')">Pending</button>
+    </div>
+
+    <ul id="taskList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
