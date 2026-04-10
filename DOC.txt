@@ -1,0 +1,3 @@
+> add progress bar
+> add style colors to the website
+> add due date
